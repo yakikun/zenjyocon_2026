@@ -1,0 +1,34 @@
+{
+  "best_epoch": 19,
+  "epochs_completed": 34,
+  "train": {
+    "n": 896,
+    "mae_rh_points": 16.22097820973872,
+    "mse_rh_points_squared": 875.9646219930657,
+    "rmse_rh_points": 29.596699511821683,
+    "mse_normalized": 0.08759646219930657
+  },
+  "validation": {
+    "n": 61,
+    "mae_rh_points": 3.015566879435777,
+    "mse_rh_points_squared": 25.270732529699494,
+    "rmse_rh_points": 5.027000351074137,
+    "mse_normalized": 0.0025270732529699496
+  },
+  "diagnostic": {
+    "n": 161,
+    "mae_rh_points": 32.288923667649996,
+    "mse_rh_points_squared": 2177.4711667813935,
+    "rmse_rh_points": 46.66338143321156,
+    "mse_normalized": 0.21774711667813937
+  },
+  "last_epoch_diagnostic": {
+    "n": 161,
+    "mae_rh_points": 33.45677325399263,
+    "mse_rh_points_squared": 2354.5488011373864,
+    "rmse_rh_points": 48.523693193504826,
+    "mse_normalized": 0.23545488011373863
+  },
+  "reload_max_error_rh_points": 0.0,
+  "input_sha256": "03478f33f4d5e15e2a9ff680c1a54bd86326c1d475a26114ac2711ce8c0bab2f"
+}
