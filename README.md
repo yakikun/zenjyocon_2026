@@ -29,7 +29,8 @@
 - `submission/demo.rb` / `submission/demo_from_images.rb`：推論〜安全契約の一括検証スクリプト
 - `submission/HARDWARE_HANDOFF.md`：ハードウェア接続・安全契約仕様書
 
-### テスト・学習済みモデル・データ
+### テスト・学習済みモデル・データ・動作デモ動画
+- `demo_video.mp4`：実機動作デモ動画（39秒・2画面構成：晴れ写真→`HTTP 200`実機給水ON、同一ID再送→`HTTP 409`二重給水遮断、雨写真→`hold`給水停止）
 - `test_humidity_nn.rb` / `submission/test_contract.rb`：自動テスト（計12件・85検証項目・0失敗）
 - `models/humidity_mlp.json` / `models/rain_mlp.json`：学習済み1時間後湿度・降雨確率モデル（各約35KB）
 - `models/metrics.json` / `models/rain_metrics.json`：日付単位分割による評価結果
